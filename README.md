@@ -1,5 +1,4 @@
-# Digital Storage Estimator - Main Branch
-
+# Digital File Storage and Transfer Estimator
 ## Purpose
 This program calculates total file storage and estimated upload time.
 
