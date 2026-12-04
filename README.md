@@ -1,4 +1,4 @@
-# Digital File Storage and Transfer Estimator
+# Conflict Demo - Digital Storage Estimator
 
 ## Purpose
 This program calculates total file storage and estimated upload time.
